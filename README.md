@@ -6,6 +6,8 @@ I'm a Digital Business (B.Sc.) student at Esslingen University of Applied Scienc
 
 I enjoy combining technology with business challenges and exploring how data-driven solutions and intelligent automation can create real business value.
 
+[**Personal portfolio website**](https://levinmo.github.io/)
+
 ## 🚀 About Me
 
 - 🎓 Studying Digital Business (B.Sc.)
